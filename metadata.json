@@ -1,0 +1,7 @@
+{
+  "name": "SpaceFit AI - 가구 컨설팅",
+  "description": "공간 사진을 분석하여 최적의 가구 배치와 견적을 제안하는 AI 가구 컨설팅 서비스입니다.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
